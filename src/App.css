@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+input, select {
+  margin: 5px;
+  padding: 8px;
+}
+
+p {
+  background: #f2f2f2;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+}
+
+h1, h2 {
+  color: #333;
+}
